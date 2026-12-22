@@ -1,0 +1,1422 @@
+{
+ "runs": 5,
+ "inputs_sha256": {
+  "jp_tables_fixedpitch.pdf": "54ac852db6e3973a1f22cb4a97c315db94230f07f5518c8057f2c0a0d7c1df76",
+  "jp_tables_proportional.pdf": "db03c42689a5f9d046d7c93477c9539ec51c86ed8f54ff16cbe1fbd38c2a5896",
+  "big_en_50p.pdf": "ebe6a6f6f5d22951f4a494904a624c266a8073b042b1826e80e5a8ba9a176425",
+  "jp_mixed_scan.pdf": "25899ea83605d041fab5aed292e811c11005d70cb0e7fa1842eeedfa72408d2e",
+  "gap_2mm.pdf": "10132ae8126b4055b0d3dc70434e8fdbe4e040e535d660f6aac2ea7c7642b655",
+  "three_2mm.pdf": "f31a4216afce81086026e209a8db16f57dcffe2e096af640d055cc22fa70fda9"
+ },
+ "results": [
+  {
+   "tool": "anydoc",
+   "version": "0.2.5",
+   "output": "Markdown（表あり）",
+   "category": "rule",
+   "file": "jp_tables_fixedpitch.pdf",
+   "label": "日本語5ページ・表3つ19行（IPAゴシック）",
+   "status": "ok",
+   "ms_median": 2.4,
+   "ms_all": [
+    2.4,
+    2.4,
+    2.3,
+    2.4,
+    2.3
+   ],
+   "table_rows_exact": "19/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "anydoc",
+   "version": "0.2.5",
+   "output": "Markdown（表あり）",
+   "category": "rule",
+   "file": "jp_tables_proportional.pdf",
+   "label": "同（IPA Pゴシック）",
+   "status": "ok",
+   "ms_median": 2.3,
+   "ms_all": [
+    2.3,
+    2.2,
+    2.3,
+    2.4,
+    2.1
+   ],
+   "table_rows_exact": "19/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "anydoc",
+   "version": "0.2.5",
+   "output": "Markdown（表あり）",
+   "category": "rule",
+   "file": "big_en_50p.pdf",
+   "label": "英語50ページ・表と図入り・約80MB",
+   "status": "ok",
+   "ms_median": 44.6,
+   "ms_all": [
+    45.6,
+    44.5,
+    45.1,
+    44.6,
+    44.2
+   ]
+  },
+  {
+   "tool": "anydoc",
+   "version": "0.2.5",
+   "output": "Markdown（表あり）",
+   "category": "rule",
+   "file": "jp_mixed_scan.pdf",
+   "label": "日本語4ページ、うち p.3 が画像だけ",
+   "status": "NeedsOcrError",
+   "detail": "page 3 of 4 needs OCR"
+  },
+  {
+   "tool": "anydoc",
+   "version": "0.2.5",
+   "output": "Markdown（表あり）",
+   "category": "rule",
+   "file": "gap_2mm.pdf",
+   "label": "日本語2段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 0.8,
+   "ms_all": [
+    0.8,
+    0.8,
+    0.8,
+    0.7,
+    0.8
+   ],
+   "columns_intact": false
+  },
+  {
+   "tool": "anydoc",
+   "version": "0.2.5",
+   "output": "Markdown（表あり）",
+   "category": "rule",
+   "file": "three_2mm.pdf",
+   "label": "日本語3段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 0.7,
+   "ms_all": [
+    0.7,
+    0.7,
+    0.7,
+    0.6,
+    0.6
+   ],
+   "columns_intact": false
+  },
+  {
+   "tool": "docread",
+   "version": "0.1.1",
+   "output": "Markdown（表あり）",
+   "category": "rule",
+   "file": "jp_tables_fixedpitch.pdf",
+   "label": "日本語5ページ・表3つ19行（IPAゴシック）",
+   "status": "ok",
+   "ms_median": 7.2,
+   "ms_all": [
+    7.4,
+    7.2,
+    7.2,
+    6.7,
+    7.0
+   ],
+   "table_rows_exact": "19/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "docread",
+   "version": "0.1.1",
+   "output": "Markdown（表あり）",
+   "category": "rule",
+   "file": "jp_tables_proportional.pdf",
+   "label": "同（IPA Pゴシック）",
+   "status": "ok",
+   "ms_median": 7.0,
+   "ms_all": [
+    7.0,
+    7.3,
+    7.0,
+    6.8,
+    6.8
+   ],
+   "table_rows_exact": "19/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "docread",
+   "version": "0.1.1",
+   "output": "Markdown（表あり）",
+   "category": "rule",
+   "file": "big_en_50p.pdf",
+   "label": "英語50ページ・表と図入り・約80MB",
+   "status": "ok",
+   "ms_median": 130.1,
+   "ms_all": [
+    130.1,
+    130.0,
+    126.5,
+    134.3,
+    135.7
+   ]
+  },
+  {
+   "tool": "docread",
+   "version": "0.1.1",
+   "output": "Markdown（表あり）",
+   "category": "rule",
+   "file": "jp_mixed_scan.pdf",
+   "label": "日本語4ページ、うち p.3 が画像だけ",
+   "status": "ok",
+   "ms_median": 4.8,
+   "ms_all": [
+    4.8,
+    4.8,
+    4.9,
+    4.5,
+    4.2
+   ],
+   "pages_with_text": 3
+  },
+  {
+   "tool": "docread",
+   "version": "0.1.1",
+   "output": "Markdown（表あり）",
+   "category": "rule",
+   "file": "gap_2mm.pdf",
+   "label": "日本語2段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 4.4,
+   "ms_all": [
+    4.5,
+    4.3,
+    4.4,
+    4.1,
+    4.8
+   ],
+   "columns_intact": true
+  },
+  {
+   "tool": "docread",
+   "version": "0.1.1",
+   "output": "Markdown（表あり）",
+   "category": "rule",
+   "file": "three_2mm.pdf",
+   "label": "日本語3段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 3.7,
+   "ms_all": [
+    3.7,
+    3.7,
+    4.2,
+    3.9,
+    3.6
+   ],
+   "columns_intact": true
+  },
+  {
+   "tool": "liteparse",
+   "version": "2.26.0",
+   "output": "Markdown（表あり）",
+   "category": "rule",
+   "file": "jp_tables_fixedpitch.pdf",
+   "label": "日本語5ページ・表3つ19行（IPAゴシック）",
+   "status": "ok",
+   "ms_median": 2.8,
+   "ms_all": [
+    2.8,
+    2.6,
+    2.8,
+    2.8,
+    2.6
+   ],
+   "table_rows_exact": "19/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "liteparse",
+   "version": "2.26.0",
+   "output": "Markdown（表あり）",
+   "category": "rule",
+   "file": "jp_tables_proportional.pdf",
+   "label": "同（IPA Pゴシック）",
+   "status": "ok",
+   "ms_median": 2.6,
+   "ms_all": [
+    2.7,
+    2.7,
+    2.6,
+    2.5,
+    2.5
+   ],
+   "table_rows_exact": "19/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "liteparse",
+   "version": "2.26.0",
+   "output": "Markdown（表あり）",
+   "category": "rule",
+   "file": "big_en_50p.pdf",
+   "label": "英語50ページ・表と図入り・約80MB",
+   "status": "ok",
+   "ms_median": 68.3,
+   "ms_all": [
+    64.0,
+    66.4,
+    68.3,
+    69.4,
+    68.6
+   ]
+  },
+  {
+   "tool": "liteparse",
+   "version": "2.26.0",
+   "output": "Markdown（表あり）",
+   "category": "rule",
+   "file": "jp_mixed_scan.pdf",
+   "label": "日本語4ページ、うち p.3 が画像だけ",
+   "status": "ok",
+   "ms_median": 0.5,
+   "ms_all": [
+    0.8,
+    0.6,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "pages_with_text": 3
+  },
+  {
+   "tool": "liteparse",
+   "version": "2.26.0",
+   "output": "Markdown（表あり）",
+   "category": "rule",
+   "file": "gap_2mm.pdf",
+   "label": "日本語2段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 1.0,
+   "ms_all": [
+    1.0,
+    0.9,
+    1.1,
+    1.0,
+    1.0
+   ],
+   "columns_intact": false
+  },
+  {
+   "tool": "liteparse",
+   "version": "2.26.0",
+   "output": "Markdown（表あり）",
+   "category": "rule",
+   "file": "three_2mm.pdf",
+   "label": "日本語3段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 1.2,
+   "ms_all": [
+    1.2,
+    1.2,
+    1.3,
+    1.3,
+    1.1
+   ],
+   "columns_intact": false
+  },
+  {
+   "tool": "opendataloader-pdf",
+   "version": "2.7.0",
+   "output": "Markdown（表あり、Java。毎回 JVM を起動）",
+   "category": "rule",
+   "file": "jp_tables_fixedpitch.pdf",
+   "label": "日本語5ページ・表3つ19行（IPAゴシック）",
+   "status": "ok",
+   "ms_median": 227.7,
+   "ms_all": [
+    248.7,
+    265.5,
+    227.7,
+    207.6,
+    205.6
+   ],
+   "table_rows_exact": "19/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "opendataloader-pdf",
+   "version": "2.7.0",
+   "output": "Markdown（表あり、Java。毎回 JVM を起動）",
+   "category": "rule",
+   "file": "jp_tables_proportional.pdf",
+   "label": "同（IPA Pゴシック）",
+   "status": "ok",
+   "ms_median": 256.2,
+   "ms_all": [
+    249.9,
+    266.2,
+    283.5,
+    232.9,
+    256.2
+   ],
+   "table_rows_exact": "19/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "opendataloader-pdf",
+   "version": "2.7.0",
+   "output": "Markdown（表あり、Java。毎回 JVM を起動）",
+   "category": "rule",
+   "file": "big_en_50p.pdf",
+   "label": "英語50ページ・表と図入り・約80MB",
+   "status": "ok",
+   "ms_median": 2858.2,
+   "ms_all": [
+    2948.5,
+    2854.6,
+    2704.8,
+    2858.2,
+    3121.8
+   ]
+  },
+  {
+   "tool": "opendataloader-pdf",
+   "version": "2.7.0",
+   "output": "Markdown（表あり、Java。毎回 JVM を起動）",
+   "category": "rule",
+   "file": "jp_mixed_scan.pdf",
+   "label": "日本語4ページ、うち p.3 が画像だけ",
+   "status": "ok",
+   "ms_median": 267.1,
+   "ms_all": [
+    268.9,
+    284.6,
+    267.1,
+    256.4,
+    263.6
+   ],
+   "pages_with_text": 0
+  },
+  {
+   "tool": "opendataloader-pdf",
+   "version": "2.7.0",
+   "output": "Markdown（表あり、Java。毎回 JVM を起動）",
+   "category": "rule",
+   "file": "gap_2mm.pdf",
+   "label": "日本語2段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 166.4,
+   "ms_all": [
+    157.2,
+    156.6,
+    168.6,
+    166.4,
+    172.5
+   ],
+   "columns_intact": true
+  },
+  {
+   "tool": "opendataloader-pdf",
+   "version": "2.7.0",
+   "output": "Markdown（表あり、Java。毎回 JVM を起動）",
+   "category": "rule",
+   "file": "three_2mm.pdf",
+   "label": "日本語3段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 168.1,
+   "ms_all": [
+    161.5,
+    174.0,
+    179.0,
+    168.1,
+    159.1
+   ],
+   "columns_intact": true
+  },
+  {
+   "tool": "kreuzberg",
+   "version": "4.10.4",
+   "output": "Markdown（見出しあり。表は文に崩れる）",
+   "category": "rule",
+   "file": "jp_tables_fixedpitch.pdf",
+   "label": "日本語5ページ・表3つ19行（IPAゴシック）",
+   "status": "ok",
+   "ms_median": 5.7,
+   "ms_all": [
+    6.1,
+    6.2,
+    5.7,
+    5.6,
+    5.4
+   ],
+   "table_rows_exact": "0/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "kreuzberg",
+   "version": "4.10.4",
+   "output": "Markdown（見出しあり。表は文に崩れる）",
+   "category": "rule",
+   "file": "jp_tables_proportional.pdf",
+   "label": "同（IPA Pゴシック）",
+   "status": "ok",
+   "ms_median": 5.4,
+   "ms_all": [
+    5.6,
+    5.3,
+    5.3,
+    5.4,
+    5.4
+   ],
+   "table_rows_exact": "0/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "kreuzberg",
+   "version": "4.10.4",
+   "output": "Markdown（見出しあり。表は文に崩れる）",
+   "category": "rule",
+   "file": "big_en_50p.pdf",
+   "label": "英語50ページ・表と図入り・約80MB",
+   "status": "ok",
+   "ms_median": 141.8,
+   "ms_all": [
+    139.7,
+    138.0,
+    145.7,
+    144.0,
+    141.8
+   ]
+  },
+  {
+   "tool": "kreuzberg",
+   "version": "4.10.4",
+   "output": "Markdown（見出しあり。表は文に崩れる）",
+   "category": "rule",
+   "file": "jp_mixed_scan.pdf",
+   "label": "日本語4ページ、うち p.3 が画像だけ",
+   "status": "ok",
+   "ms_median": 2.2,
+   "ms_all": [
+    2.3,
+    2.0,
+    2.2,
+    2.2,
+    2.1
+   ],
+   "pages_with_text": 3
+  },
+  {
+   "tool": "kreuzberg",
+   "version": "4.10.4",
+   "output": "Markdown（見出しあり。表は文に崩れる）",
+   "category": "rule",
+   "file": "gap_2mm.pdf",
+   "label": "日本語2段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 3.1,
+   "ms_all": [
+    3.1,
+    3.1,
+    3.2,
+    3.0,
+    3.2
+   ],
+   "columns_intact": true
+  },
+  {
+   "tool": "kreuzberg",
+   "version": "4.10.4",
+   "output": "Markdown（見出しあり。表は文に崩れる）",
+   "category": "rule",
+   "file": "three_2mm.pdf",
+   "label": "日本語3段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 3.1,
+   "ms_all": [
+    3.4,
+    3.1,
+    3.0,
+    3.0,
+    3.2
+   ],
+   "columns_intact": true
+  },
+  {
+   "tool": "markitdown",
+   "version": "0.1.10",
+   "output": "Markdown（PDFは文字だけ）",
+   "category": "rule",
+   "file": "jp_tables_fixedpitch.pdf",
+   "label": "日本語5ページ・表3つ19行（IPAゴシック）",
+   "status": "ok",
+   "ms_median": 32.6,
+   "ms_all": [
+    36.7,
+    31.8,
+    32.6,
+    36.5,
+    31.7
+   ],
+   "table_rows_exact": "0/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "markitdown",
+   "version": "0.1.10",
+   "output": "Markdown（PDFは文字だけ）",
+   "category": "rule",
+   "file": "jp_tables_proportional.pdf",
+   "label": "同（IPA Pゴシック）",
+   "status": "ok",
+   "ms_median": 32.2,
+   "ms_all": [
+    33.7,
+    32.2,
+    34.4,
+    32.2,
+    31.1
+   ],
+   "table_rows_exact": "0/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "markitdown",
+   "version": "0.1.10",
+   "output": "Markdown（PDFは文字だけ）",
+   "category": "rule",
+   "file": "big_en_50p.pdf",
+   "label": "英語50ページ・表と図入り・約80MB",
+   "status": "ok",
+   "ms_median": 1018.3,
+   "ms_all": [
+    986.5,
+    1026.8,
+    1033.9,
+    995.3,
+    1018.3
+   ]
+  },
+  {
+   "tool": "markitdown",
+   "version": "0.1.10",
+   "output": "Markdown（PDFは文字だけ）",
+   "category": "rule",
+   "file": "jp_mixed_scan.pdf",
+   "label": "日本語4ページ、うち p.3 が画像だけ",
+   "status": "ok",
+   "ms_median": 14.4,
+   "ms_all": [
+    15.3,
+    13.8,
+    16.7,
+    13.2,
+    14.4
+   ],
+   "pages_with_text": 3
+  },
+  {
+   "tool": "markitdown",
+   "version": "0.1.10",
+   "output": "Markdown（PDFは文字だけ）",
+   "category": "rule",
+   "file": "gap_2mm.pdf",
+   "label": "日本語2段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 24.9,
+   "ms_all": [
+    26.3,
+    26.1,
+    23.4,
+    24.6,
+    24.9
+   ],
+   "columns_intact": false
+  },
+  {
+   "tool": "markitdown",
+   "version": "0.1.10",
+   "output": "Markdown（PDFは文字だけ）",
+   "category": "rule",
+   "file": "three_2mm.pdf",
+   "label": "日本語3段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 16.3,
+   "ms_all": [
+    15.2,
+    15.4,
+    16.3,
+    16.6,
+    18.6
+   ],
+   "columns_intact": false
+  },
+  {
+   "tool": "pdfplumber",
+   "version": "0.11.11",
+   "output": "文字＋表（表は別に取り出す）",
+   "category": "rule",
+   "file": "jp_tables_fixedpitch.pdf",
+   "label": "日本語5ページ・表3つ19行（IPAゴシック）",
+   "status": "ok",
+   "ms_median": 29.0,
+   "ms_all": [
+    28.8,
+    30.2,
+    29.0,
+    30.7,
+    28.7
+   ],
+   "table_rows_exact": "19/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "pdfplumber",
+   "version": "0.11.11",
+   "output": "文字＋表（表は別に取り出す）",
+   "category": "rule",
+   "file": "jp_tables_proportional.pdf",
+   "label": "同（IPA Pゴシック）",
+   "status": "ok",
+   "ms_median": 29.5,
+   "ms_all": [
+    58.3,
+    29.8,
+    28.9,
+    29.5,
+    28.2
+   ],
+   "table_rows_exact": "19/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "pdfplumber",
+   "version": "0.11.11",
+   "output": "文字＋表（表は別に取り出す）",
+   "category": "rule",
+   "file": "big_en_50p.pdf",
+   "label": "英語50ページ・表と図入り・約80MB",
+   "status": "ok",
+   "ms_median": 813.2,
+   "ms_all": [
+    842.9,
+    810.1,
+    801.6,
+    813.2,
+    815.4
+   ]
+  },
+  {
+   "tool": "pdfplumber",
+   "version": "0.11.11",
+   "output": "文字＋表（表は別に取り出す）",
+   "category": "rule",
+   "file": "jp_mixed_scan.pdf",
+   "label": "日本語4ページ、うち p.3 が画像だけ",
+   "status": "ok",
+   "ms_median": 4.0,
+   "ms_all": [
+    4.0,
+    4.0,
+    3.8,
+    4.2,
+    3.9
+   ],
+   "pages_with_text": 3
+  },
+  {
+   "tool": "pdfplumber",
+   "version": "0.11.11",
+   "output": "文字＋表（表は別に取り出す）",
+   "category": "rule",
+   "file": "gap_2mm.pdf",
+   "label": "日本語2段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 9.1,
+   "ms_all": [
+    9.4,
+    10.2,
+    8.9,
+    9.1,
+    9.1
+   ],
+   "columns_intact": false
+  },
+  {
+   "tool": "pdfplumber",
+   "version": "0.11.11",
+   "output": "文字＋表（表は別に取り出す）",
+   "category": "rule",
+   "file": "three_2mm.pdf",
+   "label": "日本語3段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 9.1,
+   "ms_all": [
+    11.2,
+    8.9,
+    9.1,
+    9.2,
+    9.0
+   ],
+   "columns_intact": false
+  },
+  {
+   "tool": "pymupdf get_text",
+   "version": "2.2",
+   "output": "文字だけ",
+   "category": "rule",
+   "file": "jp_tables_fixedpitch.pdf",
+   "label": "日本語5ページ・表3つ19行（IPAゴシック）",
+   "status": "ok",
+   "ms_median": 2.8,
+   "ms_all": [
+    3.1,
+    2.7,
+    2.6,
+    3.0,
+    2.8
+   ],
+   "table_rows_exact": "0/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "pymupdf get_text",
+   "version": "2.2",
+   "output": "文字だけ",
+   "category": "rule",
+   "file": "jp_tables_proportional.pdf",
+   "label": "同（IPA Pゴシック）",
+   "status": "ok",
+   "ms_median": 2.7,
+   "ms_all": [
+    2.7,
+    2.6,
+    2.7,
+    2.7,
+    2.5
+   ],
+   "table_rows_exact": "0/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "pymupdf get_text",
+   "version": "2.2",
+   "output": "文字だけ",
+   "category": "rule",
+   "file": "big_en_50p.pdf",
+   "label": "英語50ページ・表と図入り・約80MB",
+   "status": "ok",
+   "ms_median": 215.0,
+   "ms_all": [
+    217.5,
+    217.6,
+    215.0,
+    214.1,
+    214.7
+   ]
+  },
+  {
+   "tool": "pymupdf get_text",
+   "version": "2.2",
+   "output": "文字だけ",
+   "category": "rule",
+   "file": "jp_mixed_scan.pdf",
+   "label": "日本語4ページ、うち p.3 が画像だけ",
+   "status": "ok",
+   "ms_median": 0.9,
+   "ms_all": [
+    1.1,
+    1.0,
+    0.9,
+    0.9,
+    0.9
+   ],
+   "pages_with_text": 3
+  },
+  {
+   "tool": "pymupdf get_text",
+   "version": "2.2",
+   "output": "文字だけ",
+   "category": "rule",
+   "file": "gap_2mm.pdf",
+   "label": "日本語2段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 1.3,
+   "ms_all": [
+    1.5,
+    1.4,
+    1.3,
+    1.3,
+    1.3
+   ],
+   "columns_intact": true
+  },
+  {
+   "tool": "pymupdf get_text",
+   "version": "2.2",
+   "output": "文字だけ",
+   "category": "rule",
+   "file": "three_2mm.pdf",
+   "label": "日本語3段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 1.3,
+   "ms_all": [
+    1.3,
+    1.2,
+    1.2,
+    1.5,
+    1.5
+   ],
+   "columns_intact": true
+  },
+  {
+   "tool": "pypdfium2",
+   "version": "5.15.2",
+   "output": "文字だけ",
+   "category": "rule",
+   "file": "jp_tables_fixedpitch.pdf",
+   "label": "日本語5ページ・表3つ19行（IPAゴシック）",
+   "status": "ok",
+   "ms_median": 1.0,
+   "ms_all": [
+    1.1,
+    1.0,
+    1.0,
+    0.9,
+    0.9
+   ],
+   "table_rows_exact": "0/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "pypdfium2",
+   "version": "5.15.2",
+   "output": "文字だけ",
+   "category": "rule",
+   "file": "jp_tables_proportional.pdf",
+   "label": "同（IPA Pゴシック）",
+   "status": "ok",
+   "ms_median": 1.0,
+   "ms_all": [
+    1.1,
+    1.0,
+    1.0,
+    0.9,
+    0.9
+   ],
+   "table_rows_exact": "0/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "pypdfium2",
+   "version": "5.15.2",
+   "output": "文字だけ",
+   "category": "rule",
+   "file": "big_en_50p.pdf",
+   "label": "英語50ページ・表と図入り・約80MB",
+   "status": "ok",
+   "ms_median": 17.0,
+   "ms_all": [
+    19.0,
+    16.6,
+    17.3,
+    17.0,
+    16.6
+   ]
+  },
+  {
+   "tool": "pypdfium2",
+   "version": "5.15.2",
+   "output": "文字だけ",
+   "category": "rule",
+   "file": "jp_mixed_scan.pdf",
+   "label": "日本語4ページ、うち p.3 が画像だけ",
+   "status": "ok",
+   "ms_median": 0.4,
+   "ms_all": [
+    0.6,
+    0.4,
+    0.4,
+    0.4,
+    0.5
+   ],
+   "pages_with_text": 3
+  },
+  {
+   "tool": "pypdfium2",
+   "version": "5.15.2",
+   "output": "文字だけ",
+   "category": "rule",
+   "file": "gap_2mm.pdf",
+   "label": "日本語2段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 0.4,
+   "ms_all": [
+    0.5,
+    0.4,
+    0.4,
+    0.4,
+    0.5
+   ],
+   "columns_intact": true
+  },
+  {
+   "tool": "pypdfium2",
+   "version": "5.15.2",
+   "output": "文字だけ",
+   "category": "rule",
+   "file": "three_2mm.pdf",
+   "label": "日本語3段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 0.5,
+   "ms_all": [
+    0.5,
+    0.5,
+    0.5,
+    0.4,
+    0.4
+   ],
+   "columns_intact": true
+  },
+  {
+   "tool": "pdftotext -layout",
+   "version": "26.03.0",
+   "output": "文字だけ（毎回別プロセス）",
+   "category": "rule",
+   "file": "jp_tables_fixedpitch.pdf",
+   "label": "日本語5ページ・表3つ19行（IPAゴシック）",
+   "status": "ok",
+   "ms_median": 20.0,
+   "ms_all": [
+    20.0,
+    25.5,
+    20.9,
+    17.8,
+    17.8
+   ],
+   "table_rows_exact": "0/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "pdftotext -layout",
+   "version": "26.03.0",
+   "output": "文字だけ（毎回別プロセス）",
+   "category": "rule",
+   "file": "jp_tables_proportional.pdf",
+   "label": "同（IPA Pゴシック）",
+   "status": "ok",
+   "ms_median": 17.1,
+   "ms_all": [
+    16.8,
+    17.3,
+    18.4,
+    17.1,
+    17.0
+   ],
+   "table_rows_exact": "0/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "pdftotext -layout",
+   "version": "26.03.0",
+   "output": "文字だけ（毎回別プロセス）",
+   "category": "rule",
+   "file": "big_en_50p.pdf",
+   "label": "英語50ページ・表と図入り・約80MB",
+   "status": "ok",
+   "ms_median": 26.8,
+   "ms_all": [
+    26.9,
+    26.8,
+    26.6,
+    26.8,
+    26.2
+   ]
+  },
+  {
+   "tool": "pdftotext -layout",
+   "version": "26.03.0",
+   "output": "文字だけ（毎回別プロセス）",
+   "category": "rule",
+   "file": "jp_mixed_scan.pdf",
+   "label": "日本語4ページ、うち p.3 が画像だけ",
+   "status": "ok",
+   "ms_median": 16.4,
+   "ms_all": [
+    16.4,
+    15.9,
+    16.1,
+    16.7,
+    16.6
+   ],
+   "pages_with_text": 3
+  },
+  {
+   "tool": "pdftotext -layout",
+   "version": "26.03.0",
+   "output": "文字だけ（毎回別プロセス）",
+   "category": "rule",
+   "file": "gap_2mm.pdf",
+   "label": "日本語2段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 15.8,
+   "ms_all": [
+    15.7,
+    15.8,
+    16.2,
+    16.1,
+    15.2
+   ],
+   "columns_intact": false
+  },
+  {
+   "tool": "pdftotext -layout",
+   "version": "26.03.0",
+   "output": "文字だけ（毎回別プロセス）",
+   "category": "rule",
+   "file": "three_2mm.pdf",
+   "label": "日本語3段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 16.0,
+   "ms_all": [
+    16.1,
+    16.4,
+    15.9,
+    15.1,
+    16.0
+   ],
+   "columns_intact": false
+  },
+  {
+   "tool": "pymupdf4llm",
+   "version": "2.2",
+   "output": "Markdown（表あり、配置モデル）",
+   "category": "model",
+   "file": "jp_tables_fixedpitch.pdf",
+   "label": "日本語5ページ・表3つ19行（IPAゴシック）",
+   "status": "ok",
+   "ms_median": 237.4,
+   "ms_all": [
+    243.0,
+    237.4,
+    235.8,
+    232.6,
+    273.7
+   ],
+   "table_rows_exact": "19/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "pymupdf4llm",
+   "version": "2.2",
+   "output": "Markdown（表あり、配置モデル）",
+   "category": "model",
+   "file": "jp_tables_proportional.pdf",
+   "label": "同（IPA Pゴシック）",
+   "status": "ok",
+   "ms_median": 254.5,
+   "ms_all": [
+    262.9,
+    254.5,
+    245.0,
+    260.1,
+    240.0
+   ],
+   "table_rows_exact": "19/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "pymupdf4llm",
+   "version": "2.2",
+   "output": "Markdown（表あり、配置モデル）",
+   "category": "model",
+   "file": "big_en_50p.pdf",
+   "label": "英語50ページ・表と図入り・約80MB",
+   "status": "ok",
+   "ms_median": 5138.9,
+   "ms_all": [
+    5138.9,
+    4995.3,
+    4889.6,
+    5202.5,
+    6581.7
+   ]
+  },
+  {
+   "tool": "pymupdf4llm",
+   "version": "2.2",
+   "output": "Markdown（表あり、配置モデル）",
+   "category": "model",
+   "file": "jp_mixed_scan.pdf",
+   "label": "日本語4ページ、うち p.3 が画像だけ",
+   "status": "ok",
+   "ms_median": 216.5,
+   "ms_all": [
+    262.4,
+    216.5,
+    470.5,
+    179.1,
+    148.7
+   ],
+   "pages_with_text": 3
+  },
+  {
+   "tool": "pymupdf4llm",
+   "version": "2.2",
+   "output": "Markdown（表あり、配置モデル）",
+   "category": "model",
+   "file": "gap_2mm.pdf",
+   "label": "日本語2段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 44.1,
+   "ms_all": [
+    45.1,
+    43.6,
+    44.3,
+    44.1,
+    43.3
+   ],
+   "columns_intact": true
+  },
+  {
+   "tool": "pymupdf4llm",
+   "version": "2.2",
+   "output": "Markdown（表あり、配置モデル）",
+   "category": "model",
+   "file": "three_2mm.pdf",
+   "label": "日本語3段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 48.1,
+   "ms_all": [
+    44.6,
+    46.1,
+    54.4,
+    52.3,
+    48.1
+   ],
+   "columns_intact": true
+  },
+  {
+   "tool": "docling",
+   "version": "2.159.1",
+   "output": "Markdown（表あり、配置・表モデル）",
+   "category": "model",
+   "file": "jp_tables_fixedpitch.pdf",
+   "label": "日本語5ページ・表3つ19行（IPAゴシック）",
+   "status": "ok",
+   "ms_median": 2330.8,
+   "ms_all": [
+    2389.2,
+    2590.5,
+    2001.9,
+    1913.1,
+    2330.8
+   ],
+   "table_rows_exact": "19/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "docling",
+   "version": "2.159.1",
+   "output": "Markdown（表あり、配置・表モデル）",
+   "category": "model",
+   "file": "jp_tables_proportional.pdf",
+   "label": "同（IPA Pゴシック）",
+   "status": "ok",
+   "ms_median": 2004.5,
+   "ms_all": [
+    1914.4,
+    2030.5,
+    2188.4,
+    2004.5,
+    1963.1
+   ],
+   "table_rows_exact": "19/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "docling",
+   "version": "2.159.1",
+   "output": "Markdown（表あり、配置・表モデル）",
+   "category": "model",
+   "file": "big_en_50p.pdf",
+   "label": "英語50ページ・表と図入り・約80MB",
+   "status": "ok",
+   "ms_median": 22889.1,
+   "ms_all": [
+    19962.8,
+    22889.1,
+    23387.6,
+    24561.4,
+    22325.2
+   ]
+  },
+  {
+   "tool": "docling",
+   "version": "2.159.1",
+   "output": "Markdown（表あり、配置・表モデル）",
+   "category": "model",
+   "file": "jp_mixed_scan.pdf",
+   "label": "日本語4ページ、うち p.3 が画像だけ",
+   "status": "ok",
+   "ms_median": 464.5,
+   "ms_all": [
+    762.5,
+    450.3,
+    496.9,
+    464.5,
+    440.0
+   ],
+   "pages_with_text": 3
+  },
+  {
+   "tool": "docling",
+   "version": "2.159.1",
+   "output": "Markdown（表あり、配置・表モデル）",
+   "category": "model",
+   "file": "gap_2mm.pdf",
+   "label": "日本語2段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 142.4,
+   "ms_all": [
+    137.5,
+    135.6,
+    142.4,
+    154.2,
+    144.3
+   ],
+   "columns_intact": true
+  },
+  {
+   "tool": "docling",
+   "version": "2.159.1",
+   "output": "Markdown（表あり、配置・表モデル）",
+   "category": "model",
+   "file": "three_2mm.pdf",
+   "label": "日本語3段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 141.5,
+   "ms_all": [
+    150.0,
+    153.8,
+    141.5,
+    139.3,
+    140.2
+   ],
+   "columns_intact": true
+  },
+  {
+   "tool": "docling+OCR",
+   "version": "2.159.1",
+   "output": "Markdown（docling の既定。OCR あり）",
+   "category": "ocr",
+   "file": "jp_tables_fixedpitch.pdf",
+   "label": "日本語5ページ・表3つ19行（IPAゴシック）",
+   "status": "ok",
+   "ms_median": 2142.8,
+   "ms_all": [
+    2014.4,
+    1693.3,
+    2142.8,
+    2252.1,
+    3047.5
+   ],
+   "table_rows_exact": "19/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "docling+OCR",
+   "version": "2.159.1",
+   "output": "Markdown（docling の既定。OCR あり）",
+   "category": "ocr",
+   "file": "jp_tables_proportional.pdf",
+   "label": "同（IPA Pゴシック）",
+   "status": "ok",
+   "ms_median": 2095.2,
+   "ms_all": [
+    4620.7,
+    2675.8,
+    1716.4,
+    2095.2,
+    1974.9
+   ],
+   "table_rows_exact": "19/19",
+   "table_cells_found": "76/76"
+  },
+  {
+   "tool": "docling+OCR",
+   "version": "2.159.1",
+   "output": "Markdown（docling の既定。OCR あり）",
+   "category": "ocr",
+   "file": "big_en_50p.pdf",
+   "label": "英語50ページ・表と図入り・約80MB",
+   "status": "ok",
+   "ms_median": 22963.9,
+   "ms_all": [
+    23797.9,
+    20439.3,
+    23320.3,
+    22963.9,
+    22716.7
+   ]
+  },
+  {
+   "tool": "docling+OCR",
+   "version": "2.159.1",
+   "output": "Markdown（docling の既定。OCR あり）",
+   "category": "ocr",
+   "file": "jp_mixed_scan.pdf",
+   "label": "日本語4ページ、うち p.3 が画像だけ",
+   "status": "ok",
+   "ms_median": 698.0,
+   "ms_all": [
+    693.6,
+    698.0,
+    693.5,
+    721.8,
+    706.1
+   ],
+   "pages_with_text": 3
+  },
+  {
+   "tool": "docling+OCR",
+   "version": "2.159.1",
+   "output": "Markdown（docling の既定。OCR あり）",
+   "category": "ocr",
+   "file": "gap_2mm.pdf",
+   "label": "日本語2段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 144.8,
+   "ms_all": [
+    177.0,
+    162.0,
+    144.8,
+    142.6,
+    144.7
+   ],
+   "columns_intact": true
+  },
+  {
+   "tool": "docling+OCR",
+   "version": "2.159.1",
+   "output": "Markdown（docling の既定。OCR あり）",
+   "category": "ocr",
+   "file": "three_2mm.pdf",
+   "label": "日本語3段組み、列の間 2mm",
+   "status": "ok",
+   "ms_median": 143.8,
+   "ms_all": [
+    143.1,
+    140.7,
+    152.1,
+    145.5,
+    143.8
+   ],
+   "columns_intact": true
+  }
+ ]
+}
