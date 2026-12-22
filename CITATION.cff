@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this benchmark or its results, please cite it as below."
+title: "pdf-markdown-bench: a reproducible comparison of PDF-to-Markdown tools on Japanese statistical tables and olmOCR-bench"
+type: software
+authors:
+  - name: "Tech Knowledge Base, Inc."
+license: MIT
+repository-code: "https://github.com/tkbstore/pdf-markdown-bench"
+version: "0.1.0"
+keywords:
+  - PDF
+  - Markdown
+  - document parsing
+  - benchmark
+  - Japanese

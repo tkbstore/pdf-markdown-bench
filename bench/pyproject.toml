@@ -1,0 +1,40 @@
+# 比較の実行環境を固定する（uv.lock に全ての依存の版とハッシュが入る。Mac・Linux 共通）
+# 使い方は run_all.sh。docling は重いので extra "model" に分けた
+[project]
+name = "docread-bench"
+version = "0.2.0"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  # 比べる道具
+  "firecrawl-anydoc==0.2.5",
+  "pdf-inspector==1.27.2",
+  "liteparse==2.26.0",
+  "opendataloader-pdf==2.7.0",
+  "kreuzberg==4.10.4",
+  "pymupdf4llm==2.2",
+  "pymupdf==2.2",
+  "markitdown[pdf]==0.1.10",
+  "pdfplumber==0.11.11",
+  "pypdfium2==5.15.2",
+  # docread 本体と見本づくり
+  "pypdf",
+  "reportlab",
+  "pillow",
+  "numpy",
+  "openpyxl",
+  "python-docx",
+  "python-pptx",
+  # 公開ベンチの取得と採点（olmocr は採点コードだけ使うので run_all.sh で --no-deps で入れる）
+  "huggingface_hub",
+  "beautifulsoup4",
+  "fuzzysearch",
+  "rapidfuzz",
+  "tqdm",
+  "playwright",
+]
+
+[project.optional-dependencies]
+model = ["docling==2.159.1"]
+
+[tool.uv]
+package = false
