@@ -7,6 +7,8 @@ authors:
 license: MIT
 repository-code: "https://github.com/tkbstore/pdf-markdown-bench"
 version: "0.1.0"
+doi: "10.5281/zenodo.25558787"
+date-released: "2026-12-23"
 keywords:
   - PDF
   - Markdown
