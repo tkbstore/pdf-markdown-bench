@@ -9,6 +9,8 @@ PDF を Markdown に変える道具12個を、公開データ2つ（総務省統
 
 引用するときは DOI [10.5281/zenodo.25558787](https://doi.org/10.5281/zenodo.25558787)（v0.1.0、Zenodo に保存）を使う。書式は `CITATION.cff` にある。
 
+解説記事（日本語）: [PDF を Markdown にする道具12個を、日本の統計と公開ベンチで比べた](https://zenn.dev/shotanagafuchi/articles/5d9767f58230ab)（Zenn、2026-12-23）
+
 ## 結果（2026-12-21、Apple M4 の Mac 1台）
 
 全部の表は [bench/results/2026-12-21-darwin-arm64/report.md](bench/results/2026-12-21-darwin-arm64/report.md)。ここに書くのは、この機械・この版・この2つのデータでの結果。
@@ -79,6 +81,7 @@ BENCH_LIGHT=1 sh bench/run_all.sh  # docling を外す
 
 A reproducible comparison of 12 PDF-to-Markdown tools on two public datasets: the Statistics Bureau of Japan's *Nihon no Tokei 2026* (日本の統計) (Japanese PDF chapters with the matching Excel tables as ground truth; 30 chapters, 541 tables) and Allen AI's olmOCR-bench (5 non-math splits, 845 files, scored with the official olmocr 0.4.27 code).
 Cite as DOI [10.5281/zenodo.25558787](https://doi.org/10.5281/zenodo.25558787) (v0.1.0, archived on Zenodo; see `CITATION.cff`).
+An article in Japanese walks through the results: https://zenn.dev/shotanagafuchi/articles/5d9767f58230ab
 The environment is pinned with `uv.lock`; `sh bench/run_all.sh` re-downloads the data, verifies SHA256, runs every tool and writes a report.
 
 Results (Apple M4 Mac, one run; speed is the median of 3 passes on a fixed sample; OCR disabled for all tools, docling with OCR shown as a reference):
